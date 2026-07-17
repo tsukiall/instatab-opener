@@ -13,3 +13,9 @@ const openImageInNewTab = (event) => {
 };
 
 document.body.addEventListener('click', openImageInNewTab, true);
+
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('.no-follow').forEach((element) => {
+    element.classList.remove('no-follow');
+  });
+});
